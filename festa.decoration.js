@@ -83,7 +83,7 @@ const decoration = {
       ];
 
       icon.style.left = Math.random() * 100 + "%";
-      icon.style.fontSize = (5 + Math.random() * 15) + "px";
+      icon.style.fontSize = (5 + Math.random() * 10) + "px";
       icon.style.animationDuration = (5 + Math.random() * 5) + "s";
 
       icon.style.setProperty("--drift", (Math.random() * 200 - 100) + "px");
