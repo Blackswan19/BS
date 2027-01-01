@@ -1,13 +1,7 @@
-
-/* DECORATION SETTINGS */
-
 const decoration = {
   on: true,
   iconfall: ["❄️"]
 };
-
-
-/* DECORATION ENGINE */
 
 (function () {
 
